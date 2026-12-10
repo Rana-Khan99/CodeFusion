@@ -1,0 +1,51 @@
+class AppStrings {
+  static const appTitle = 'E-Pharma';
+  static const welcome = 'Welcome to the app!';
+  static const loginButton = 'Login';
+  static const CheckoutScreenAppbarTitle = 'Checkout';
+  static const CheckoutScreenBodyHeadTitle = 'Payment';
+  static const CheckoutScreenCardOneTitle = 'Master Card';
+  static const CheckoutScreenCardTwoTitle = 'Pay Pal';
+  static const CheckoutScreenCardThirdTitle = ' All 15 methods';
+  static const CheckoutScreenContainerTextone = 'EcoThrive';
+  static const CheckoutScreenContainerTexttwo = '1234';
+  static const CheckoutScreenContainerTextthird1 = 'Jonathan Smith';
+  static const CheckoutScreenContainerTextthird2 = '12/29 ';
+  static const CheckoutScreenCardForthTitle = ' Total (6 items)';
+  static const CheckoutScreenCardForthTraling = ' \$27.59';
+  static const CheckoutScreenPayButton = ' Pay';
+  static const PaymentSuccessful = ' Payment Successful';
+  static const PaymentSuccessfulMassageOne = ' Payment Successful! Thanks for your ';
+  static const PaymentSuccessfulMassageTwo =  "order - it's now confirmed . " ;
+  static const PaymentDetails =  "Payment Details " ;
+  static const PaymentDetailsTransactionID =  "Transaction ID" ;
+  static const TransactionID =  "4051 3543 1002" ;
+  static const PaymentDetailsTransactionDate =  "Date" ;
+  static const TransactionDate =  "1 April 2025" ;
+  static const PaymentDetailsTransactionTypeofTransaction =  "Type of Transaction" ;
+  static const TypeofTransaction =  "Master Card " ;
+  static const PaymentDetailsTransactionTotal =  "Total " ;
+  static const TransactionTotal =  "\$27.59  " ;
+  static const PaymentDetailsTransactionStatus =  "Status " ;
+  static const TransactionStatus =  "Success " ;
+  static const TrackYourButton =  "Track Your Order " ;
+  static const BacktoHomeButton =  "Back to Home " ;
+  static const TotalOrder =  "Total Order " ;
+  static const TotalOrderValue=  " \$ 270.50" ;
+  static const PersonalInformation =  " Personal Information " ;
+  static const DeliveryType =  " Delivery Type " ;
+  static const DeliveryTypeExpress =  " Express " ;
+  static const DeliveryTypeNormal =  " Normal " ;
+  static const DeliveryMethod =  " Delivery Method " ;
+  static const CashOnDelivery =  " Cash On Delivery " ;
+  static const DigitalPayment =  " Digital Payment " ;
+  static const ConfirmedOrder =  " Confirmed Order " ;
+  static const OrderConfirmed =  "Order Confirmed !" ;
+  static const OrderSuccesfullyMassage =  "Your Order has been placed successfully," ;
+  static const OrderHistory =  " Order History" ;
+  static const OrderTime =  " Get Delivery by Mon, 06 feb - Thu, 09 feb" ;
+  static const TrackMyOrder =  " Track My Order" ;
+  static const ContinueShopping =  " Continue Shopping" ;
+
+// Add more strings
+}
